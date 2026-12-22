@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 74930000
+D WE-STST SMT Super Tiny Signal Transformer Super Tiny Signal Transformer; 1:1 transformer; 350 H @ 8 mA DC bias inductance; Follows IEEE 802.3 requirements; ETR from -40C to +105C
+K
+F https://www.we-online.com/catalog/datasheet/74930000.pdf
+$ENDCMP
+#
+#End Doc Library

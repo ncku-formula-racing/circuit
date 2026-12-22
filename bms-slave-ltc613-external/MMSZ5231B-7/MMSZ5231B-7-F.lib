@@ -1,0 +1,28 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model MMSZ5231B-7-F
+#/303167/1760724/2.50/2/2/Zener Diode
+DEF MMSZ5231B-7-F Z 0 30 Y Y 1 F N
+F0 "Z" 400 350 50 H V L CNN
+F1 "MMSZ5231B-7-F" 400 250 50 H V L CNN
+F2 "SOD3716X145N" 400 150 50 H I L CNN
+F3 "https://www.diodes.com//assets/Datasheets/ds18010.pdf" 400 50 50 H I L CNN
+F4 "Zener Diode 5.1V 5% 500mW SOD123 Diodes Inc MMSZ5231B-7-F Zener Diode, 5.1V 5% 0.5 W SMT 2-Pin SOD-123" 400 -50 50 H I L CNN "Description"
+F5 "1.45" 400 -150 50 H I L CNN "Height"
+F6 "621-MMSZ5231B-F" 400 -250 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/MMSZ5231B-7-F?qs=2ygBApjwyeMh7Sf0YL1qSw%3D%3D" 400 -350 50 H I L CNN "Mouser Price/Stock"
+F8 "Diodes Incorporated" 400 -450 50 H I L CNN "Manufacturer_Name"
+F9 "MMSZ5231B-7-F" 400 -550 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X ~ 1 0 0 100 R 50 50 0 0 P
+X ~ 2 600 0 100 L 50 50 0 0 P
+P 2 0 1 6 200 80 200 -80 N
+P 2 0 1 6 200 80 240 100 N
+P 2 0 1 6 160 -100 200 -80 N
+P 2 0 1 6 100 0 200 0 N
+P 2 0 1 6 500 0 400 0 N
+P 4 0 1 10 200 0 400 100 400 -100 200 0 F
+ENDDRAW
+ENDDEF
+#
+#End Library

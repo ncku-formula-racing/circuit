@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MMSZ5231B-7-F
+D Zener Diode 5.1V 5% 500mW SOD123 Diodes Inc MMSZ5231B-7-F Zener Diode, 5.1V 5% 0.5 W SMT 2-Pin SOD-123
+K
+F https://www.diodes.com//assets/Datasheets/ds18010.pdf
+$ENDCMP
+#
+#End Doc Library
