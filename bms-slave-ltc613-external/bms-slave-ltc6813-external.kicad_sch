@@ -2046,6 +2046,175 @@
 				)
 			)
 		)
+		(symbol "Device:LED"
+			(pin_numbers hide)
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Device:Q_NPN_CBE"
 			(pin_names
 				(offset 0) hide)
@@ -5040,7 +5209,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 39.37) (xy 142.24 39.37)
+			(xy 162.56 39.37) (xy 154.94 39.37)
 		)
 		(stroke
 			(width 0)
@@ -6207,6 +6376,16 @@
 			(type default)
 		)
 		(uuid "4bb46eca-c15c-4669-8b63-b42a376cc1da")
+	)
+	(wire
+		(pts
+			(xy 147.32 39.37) (xy 142.24 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c6c20db-1ffe-4e18-a67d-db25d27a27e1")
 	)
 	(wire
 		(pts
@@ -14247,7 +14426,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "49.9R"
+		(property "Value" "60R"
 			(at 200.66 172.7199 0)
 			(effects
 				(font
@@ -17680,6 +17859,74 @@
 			(project "bms-slave-ltc6813-external"
 				(path "/971100fc-aae6-419d-817a-961e8d4fe57c"
 					(reference "Q12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 151.13 39.37 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63f2eeab-eedc-454e-861f-7e17e2927e0a")
+		(property "Reference" "D21"
+			(at 152.7175 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 152.7175 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 151.13 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 151.13 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 151.13 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "066c6197-d7ef-46ff-8517-f35869b178c4")
+		)
+		(pin "1"
+			(uuid "1b5b684f-86d9-430f-8cd3-5f049cd477ef")
+		)
+		(instances
+			(project "bms-slave-ltc6813-external"
+				(path "/971100fc-aae6-419d-817a-961e8d4fe57c"
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -23166,7 +23413,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "49.9R"
+		(property "Value" "60R"
 			(at 200.66 142.2399 0)
 			(effects
 				(font
@@ -24194,7 +24441,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "49.9R"
+		(property "Value" "60R"
 			(at 200.66 152.3999 0)
 			(effects
 				(font
@@ -25781,7 +26028,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "50R"
+		(property "Value" "60R"
 			(at 200.66 182.8799 0)
 			(effects
 				(font
